@@ -1,9 +1,14 @@
-Welcome to the Java-GPA-Calculator wiki!
+Welcome to my Java-GPA-Calculator wiki! 
 
-The first version (saved under the brand "First Version") of this program uses Scanner and DecimalFormat to create a simple system of calculating a GPA. It's okay for just getting back into Java after not doing it for several years. 
+This wiki will be used to save my notes about the different versions of the calculator, which are stored under different branches in github, named "First Version," "Second Version," etc. 
 
-I want to improve the user interface by using JOptionPane in the next iteration. I also don't like that the GPA rounds instead of truncates.
+FIRST VERSION NOTES: 
 
-In this version, I updated the input from Scanner to JOptionPane. I also fixed the GPA, so that it truncates rather than rounding.
+This uses Scanner and DecimalFormat to create a simple application to calculate a grade point average (GPA). 
 
-In the next version, I want all of inputs to be entered in one window. I think that this may be done in JPanel.
+SECOND VERSION: 
+
+This version improves the user interface by implementing JOptionPane. 
+
+It also solves the problem of the GPA rounding instead of truncating. 
+
